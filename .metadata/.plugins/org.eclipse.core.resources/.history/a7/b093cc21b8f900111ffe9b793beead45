@@ -1,0 +1,14 @@
+package com.kh.mvc;
+
+import org.springframework.stereotype.Controller;
+
+// @(어노테이션) : 프로그래밍 주석
+//특정 클래스나 기능을 상황에 맞게 동작하도록 정의하는 기능
+@Controller
+public class TestController {
+	
+	public TestController() {
+		System.out.println("--TestController생성자 호출--");
+	}
+	
+}

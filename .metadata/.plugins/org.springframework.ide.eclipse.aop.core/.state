@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aop-reference-model>
+<aop-project name="Ex1216_first"/>
+<aop-project name="Ex1217_mvc"/>
+<aop-project name="Ex1218_student"/>
+<aop-project name="Study1"/>
+<aop-project name="Ex1217_db"/>
+<aop-project name="Ex1218_dept"/>
+<aop-project name="Ex1217_dept"/>
+</aop-reference-model>

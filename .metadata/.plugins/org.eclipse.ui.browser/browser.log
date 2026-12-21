@@ -1,0 +1,41 @@
+
+12월 17, 2026 10:30:57.356 NEW SESSION
+12월 17, 2026 10:30:57.357 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 17, 2026 11:20:51.708 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 17, 2026 11:42:18.65 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 17, 2026 12:26:47.582 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 17, 2026 12:27:15.399 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 17, 2026 12:47:28.444 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 17, 2026 14:11:51.556 Created TensorFlow Lite XNNPACK delegate for CPU.
+12월 17, 2026 14:21:39.154 [6040:1792:1217/142139.153:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:21:39.156 [6040:1792:1217/142139.155:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:21:41.701 [6040:1792:1217/142141.701:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:21:41.789 [6040:1792:1217/142141.788:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:21:41.871 [6040:1792:1217/142141.871:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:21:46.374 [6040:1792:1217/142146.373:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:21:46.471 [6040:1792:1217/142146.471:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:21:47.904 [6040:1792:1217/142147.904:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:21:50.598 [6040:1792:1217/142150.598:ERROR:components\device_event_log\device_event_log_impl.cc:211] [14:21:50.599] Bluetooth: bluetooth_adapter_winrt.cc:1082 Getting Default Adapter failed.
+12월 17, 2026 14:50:22.377 [6040:1792:1217/145022.376:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:22.377 [6040:1792:1217/145022.376:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:22.429 [6040:1792:1217/145022.428:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:22.429 [6040:1792:1217/145022.429:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:23.232 [6040:1792:1217/145023.232:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:23.463 [6040:1792:1217/145023.463:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:23.464 [6040:1792:1217/145023.463:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:23.518 [6040:1792:1217/145023.518:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:23.520 [6040:1792:1217/145023.520:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:23.565 [6040:1792:1217/145023.565:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:23.612 [6040:1792:1217/145023.611:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 14:50:25.59 [6040:1792:1217/145025.059:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:42.316 [6040:1792:1217/151742.316:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:42.317 [6040:1792:1217/151742.316:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:42.364 [6040:1792:1217/151742.362:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:42.364 [6040:1792:1217/151742.364:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:42.437 [6040:1792:1217/151742.437:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:43.156 [6040:1792:1217/151743.155:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:43.272 [6040:1792:1217/151743.272:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:43.389 [6040:1792:1217/151743.388:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:43.590 [6040:1792:1217/151743.589:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 15:17:44.442 [6040:1792:1217/151744.442:ERROR:chrome\browser\ui\webui\ntp\new_tab_ui.cc:54] Requested load of chrome://newtab/ for incorrect profile type.
+12월 17, 2026 16:26:35.391 Created TensorFlow Lite XNNPACK delegate for CPU.

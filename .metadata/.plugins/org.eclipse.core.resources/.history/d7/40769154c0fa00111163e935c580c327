@@ -1,0 +1,16 @@
+package com.kh.fruit;
+
+import org.springframework.stereotype.Controller;
+
+import dao.FruitDAO;
+
+@Controller
+public class FruitController {
+	
+	FruitDAO fruitDao;
+	
+	public void setFruitDao(FruitDAO fruitDao) {
+		this.fruitDao = fruitDao;
+	}
+	
+}

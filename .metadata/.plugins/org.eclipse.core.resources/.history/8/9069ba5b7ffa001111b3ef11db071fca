@@ -1,0 +1,16 @@
+package com.kh.dept;
+
+import org.springframework.stereotype.Controller;
+
+import dao.DeptDAO;
+
+@Controller
+public class DeptController {
+	DeptDAO deptDao;
+	
+	public void setDeptDao(DeptDAO deptDao) {
+		this.deptDao = deptDao;
+	}
+	
+	
+}

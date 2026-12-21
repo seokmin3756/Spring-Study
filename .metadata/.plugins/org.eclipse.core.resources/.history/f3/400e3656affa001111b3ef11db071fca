@@ -1,0 +1,55 @@
+package com.kh.student;
+
+
+import java.util.List;
+
+import org.apache.ibatis.session.SqlSession;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import dao.StudentDAO;
+import vo.StudentVO;
+
+@Controller
+public class StudentController {
+
+	StudentDAO studentDao;
+	
+	public void setStudentDao(StudentDAO studentDao) {
+		this.studentDao = studentDao;
+	}
+	
+	@RequestMapping(value= {"/", "/student_list.do"})
+	public String list(Model model) {
+		
+		List<StudentVO> list = studentDao.selectList();
+		
+		model.addAttribute("list",list);
+		
+		return "student/student_list";
+		
+	}
+	
+	//삭제
+	@RequestMapping("/student_del.do")
+	public String delete(int no) {
+		
+		int res = studentDao.delete(no);
+		
+		return "redirect:student_list.do";
+		
+	}
+	
+	//ajax삭제
+	@RequestMapping("/sj_del.do")
+	public String delete2(int no) {
+		
+		int res =studentDao.delete(no);
+		
+		return "redirect:student_list.do";
+	}
+	
+	
+	
+}

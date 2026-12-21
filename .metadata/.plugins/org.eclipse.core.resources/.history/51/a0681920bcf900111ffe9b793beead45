@@ -1,0 +1,40 @@
+package com.kh.mvc;
+
+import javax.servlet.http.HttpServletRequest;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+// @(어노테이션) : 프로그래밍 주석
+//특정 클래스나 기능을 상황에 맞게 동작하도록 정의하는 기능
+@Controller
+public class TestController {
+	
+	public TestController() {
+		System.out.println("--TestController생성자 호출--");
+	}
+	
+	@RequestMapping("/test.do")
+	public String test() {
+		System.out.println("test.do매핑 호출");
+		
+		//포워딩
+		return "test";
+	}
+	
+	@RequestMapping("/greet.do")
+	public String greet(Model model, HttpServletRequest request) {
+		
+		model.addAttribute("msg", "바인딩 된 값");
+		
+		String[] msg2 = {"안녕","hi","hello"};
+		model.addAttribute("msg2",msg2);
+		
+		String ip = request.getRemoteAddr();
+		model.addAttribute("ip",ip);
+		
+		return "greet";
+	}
+	
+}

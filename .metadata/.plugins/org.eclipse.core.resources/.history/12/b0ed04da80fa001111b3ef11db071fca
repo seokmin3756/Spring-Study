@@ -1,0 +1,31 @@
+package com.kh.dept;
+
+import java.util.List;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import dao.DeptDAO;
+import vo.DeptVO;
+
+@Controller
+public class DeptController {
+	DeptDAO deptDao;
+	
+	public void setDeptDao(DeptDAO deptDao) {
+		this.deptDao = deptDao;
+	}
+	
+	@RequestMapping(value = {"/","/dept_list.do"})
+	public String list(Model model) {
+		
+		List<DeptVO> list =deptDao.selectList();
+		
+		model.addAttribute("list",list);
+		
+		
+	}
+	
+	
+}

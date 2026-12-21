@@ -1,0 +1,20 @@
+package com.kh.dept;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import dao.DeptDAO;
+
+@Controller
+public class DeptController {
+	DeptDAO deptDao;
+	
+	public void setDeptDao(DeptDAO deptDao) {
+		this.deptDao = deptDao;
+	}
+	
+	@RequestMapping(value = {"/","/dept_list.do"})
+	
+	
+	
+}

@@ -1,0 +1,21 @@
+package dao;
+
+import java.awt.List;
+
+import org.apache.ibatis.session.SqlSession;
+
+public class MemberDAO {
+
+	SqlSession sqlSession;
+	public void setSqlSession(SqlSession sqlSession) {
+		this.sqlSession = sqlSession;
+	}
+	
+	public List<MemberVO> selectList(){
+		
+		
+		
+	}
+	
+	
+}

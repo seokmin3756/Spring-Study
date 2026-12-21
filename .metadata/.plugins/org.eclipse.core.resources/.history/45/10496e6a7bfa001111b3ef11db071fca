@@ -1,0 +1,9 @@
+package dao;
+
+import org.apache.ibatis.session.SqlSession;
+
+public class DeptDAO {
+
+	SqlSession sqlSession ;
+	
+}

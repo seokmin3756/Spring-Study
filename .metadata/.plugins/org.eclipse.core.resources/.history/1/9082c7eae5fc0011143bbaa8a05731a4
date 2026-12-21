@@ -1,0 +1,23 @@
+package com.kh.student;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import dao.MemberDAO;
+
+@Controller
+public class MemberController {
+	
+	MemberDAO memDao;
+
+	public MemberController(MemberDAO memDao ) {
+		this.memDao = memDao;
+		
+	}
+	
+	
+	
+	
+	
+	
+}

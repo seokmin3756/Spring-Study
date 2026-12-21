@@ -1,0 +1,54 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Insert title here</title>
+	</head>
+	<body>
+	<form>
+		<table border="1">
+			<input 
+					value= "${vo.no}"/>
+			
+			
+			<tr>
+				<th>이름</th>
+				<td>
+				<input value="${vo.name}"/>
+				</td>
+			</tr>
+			
+			<tr>
+				<th>국어</th>
+				<td>
+				<input value="${vo.kor}"/>
+				</td>
+			</tr>
+			
+			<tr>
+				<th>영어</th>
+				<td>
+				<input value="${vo.eng}"/>
+				</td>
+			</tr>
+			
+			<tr>
+				<th>수학</th>
+				<td>
+				<input value="${vo.mat}"/>
+				</td>
+			</tr>
+			
+			<tr>
+				<td>
+					<input type="button"
+							value="수정하기"
+							onClick="send(this.form)"/>
+				</td>
+			</tr>
+		</table>
+	</form>
+	</body>
+</html>

@@ -1,0 +1,8 @@
+package vo;
+
+public class DeptVO {
+
+	int deptno;
+	String dname,loc;
+	
+}

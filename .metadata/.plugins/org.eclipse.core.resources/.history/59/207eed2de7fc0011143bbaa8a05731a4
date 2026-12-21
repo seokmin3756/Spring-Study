@@ -1,0 +1,32 @@
+package com.kh.student;
+
+import java.awt.List;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+
+import dao.MemberDAO;
+
+@Controller
+public class MemberController {
+	
+	MemberDAO memDao;
+
+	public MemberController(MemberDAO memDao ) {
+		this.memDao = memDao;
+		
+	}
+	@RequestMapping(value={"/","/list.do"})
+	public String list(Model model) {
+	
+			
+		
+		
+	}
+	
+	
+	
+	
+	
+}

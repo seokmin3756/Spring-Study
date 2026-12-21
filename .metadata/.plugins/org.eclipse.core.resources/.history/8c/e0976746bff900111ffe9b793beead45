@@ -1,0 +1,48 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Insert title here</title>
+	</head>
+	<body>
+		<form>
+			
+			<table border="1">
+			
+				<caption>파라미터 전달</caption>
+			
+				<tr>
+					<th>이름</th>
+					<td>
+						<input name = "name"/>
+					</td>
+				</tr>
+				
+				<tr>
+					<th>나이</th>
+					<td>
+						<input name = "age"/>
+					</td>
+				</tr>
+				
+				<tr>
+					<th>전화</th>
+					<td>
+						<input name = "tel"/>
+					</td>
+				</tr>
+				
+				<tr>
+					<td colspan="2">
+						<input type="button"
+								value="전송1"
+								onClick="send1(this.form)"/>
+					</td>
+				</tr>
+			</table>
+			
+		</form>
+	</body>
+</html>
