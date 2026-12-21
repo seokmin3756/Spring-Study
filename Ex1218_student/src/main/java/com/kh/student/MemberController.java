@@ -28,12 +28,22 @@ public class MemberController {
 	model.addAttribute("list",list);
 	
 	return "member/member_list";
-			
-		
-		
 	}
 	
+	@RequestMapping("/mem_del.do")
+	public String delete(int idx) {
+		
+	int res = memDao.delete(idx);
 	
+	return "redirect: list.do";
+			
+	}
+	
+	@RequestMapping("mem_regi_form.do")
+	public String regiForm() {
+		
+		return "member/mem_regi_form";
+	}
 	
 	
 	

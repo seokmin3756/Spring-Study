@@ -22,5 +22,12 @@ public class MemberDAO {
 		
 	}
 	
+	public int delete( int idx) {
+		
+	int res = sqlSession.delete("m.member_del",idx);
+	return res;
+		
+	}
+	
 	
 }

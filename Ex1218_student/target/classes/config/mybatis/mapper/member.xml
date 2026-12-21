@@ -10,7 +10,12 @@ PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
 
 </select>
 
+<delete id="member_del" parameterType="int">
 
+	delete from member where idx=#{idx}
+
+
+</delete>
 
 </mapper>
 
