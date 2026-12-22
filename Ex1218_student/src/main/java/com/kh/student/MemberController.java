@@ -45,6 +45,16 @@ public class MemberController {
 		return "member/mem_regi_form";
 	}
 	
+	@RequestMapping("mem_regi.do")
+	public String regi(MemberVO vo) {
+		
+		int res = memDao.insert(vo);
+		
+		return "redirect: list.do";
+		
+	}
+	
+	
 	
 	
 }

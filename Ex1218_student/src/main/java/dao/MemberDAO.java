@@ -29,5 +29,11 @@ public class MemberDAO {
 		
 	}
 	
+	public int insert(MemberVO vo) {
+		
+		int res = sqlSession.insert("m.member_insert",vo);
+		return res;
+	}
+	
 	
 }

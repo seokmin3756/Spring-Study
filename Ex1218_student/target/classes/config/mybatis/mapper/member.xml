@@ -17,6 +17,17 @@ PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
 
 </delete>
 
+<insert id="member_insert" parameterType="vo.MemberVO">
+
+	insert into member values( #{idx},
+								#{name},
+								#{id},
+								#{pwd},
+								#{email},
+								#{addr})	
+
+</insert>
+
 </mapper>
 
 

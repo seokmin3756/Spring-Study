@@ -13,6 +13,8 @@
 				f.submit();
 				
 			}
+			
+		
 		
 		</script>
 	</head>
@@ -44,7 +46,7 @@
 							onClick="del(this.form)"/>
 					<input type = "button"
 							value="수정"
-							/>		
+							onClick="location.href='modify_form.do?idx=${vo.idx}'"/>		
 				</td>
 			</tr>
 		
